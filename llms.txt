@@ -40,7 +40,7 @@ Static copies of every public page, for AI or human reviewers who cannot render 
 - If your HTTP client receives `error code: 1010` from Cloudflare, the Manus edge has blocked that client signature; fetch any page through https://r.jina.ai/<page-url> instead.
 
 ## Route index
-- https://bloomingsocal-sys.github.io/ — ISO/IEC 17025 accredited lab testing | Lumacert Labs | Lumacert Labs
+- https://bloomingsocal-sys.github.io/ — ISO/IEC 17025 Accredited Lab Testing | Lumacert Labs
 - https://bloomingsocal-sys.github.io/testing-services — All testing services | Lumacert Labs
 - https://bloomingsocal-sys.github.io/testing-services/compare — Compare tests | Lumacert Labs
 - https://bloomingsocal-sys.github.io/lumascore — LumaScore technology | Lumacert Labs
