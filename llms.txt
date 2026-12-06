@@ -1,19 +1,18 @@
 # Lumacert Labs
 
-> ISO/IEC 17025 accredited food, supplement and pet food testing laboratory. This file describes the public website at https://bloomingsocal-sys.github.io for AI agents and auditors.
+> ISO/IEC 17025 accredited food, supplement and peptide testing laboratory. This file describes the public website at https://bloomingsocal-sys.github.io for AI agents and auditors.
 
 ## What the company does
-- Accredited pathogen, nutrition, contaminant and shelf-life testing for food, supplement, nutraceutical and pet food brands.
-- LumaScore, a proprietary real-time PCR and enrichment method that reports pathogen screens the same day.
+- Accredited pathogen, nutrition, contaminant and shelf-life testing for food, supplement, nutraceutical and peptide brands.
+- Same-day pathogen screening by rapid real-time PCR, reported on an accredited COA.
 - Lab numbers on certificates can be verified publicly at /results without an account.
 
 ## Site structure
-- https://bloomingsocal-sys.github.io/ — home, services overview, LumaScore comparison, industries.
+- https://bloomingsocal-sys.github.io/ — home, services overview, industries and compliance documentation.
 - https://bloomingsocal-sys.github.io/testing-services — searchable catalog of 41 tests with filters and side-by-side comparison.
 - https://bloomingsocal-sys.github.io/testing-services/<slug> — a page per test: what it detects, sample size, turnaround, method.
 - https://bloomingsocal-sys.github.io/services/<slug> — service programs: pathogen, indicators, environmental, shelf life, stability.
 - https://bloomingsocal-sys.github.io/industries/<slug> — pet food, nutraceuticals, ready-to-eat and retail, food manufacturing.
-- https://bloomingsocal-sys.github.io/lumascore — how the LumaScore system works.
 - https://bloomingsocal-sys.github.io/accreditations — ISO/IEC 17025, PJLA and ILAC-MRA scope.
 - https://bloomingsocal-sys.github.io/request-testing — public request form; no login needed.
 - https://bloomingsocal-sys.github.io/results — public lab-number lookup for released certificates.
@@ -43,7 +42,6 @@ Static copies of every public page, for AI or human reviewers who cannot render 
 - https://bloomingsocal-sys.github.io/ — ISO/IEC 17025 Accredited Lab Testing | Lumacert Labs
 - https://bloomingsocal-sys.github.io/testing-services — All testing services | Lumacert Labs
 - https://bloomingsocal-sys.github.io/testing-services/compare — Compare tests | Lumacert Labs
-- https://bloomingsocal-sys.github.io/lumascore — LumaScore technology | Lumacert Labs
 - https://bloomingsocal-sys.github.io/accreditations — Accreditations | Lumacert Labs
 - https://bloomingsocal-sys.github.io/about — About the lab | Lumacert Labs
 - https://bloomingsocal-sys.github.io/contact — Contact the lab | Lumacert Labs
@@ -97,7 +95,7 @@ Static copies of every public page, for AI or human reviewers who cannot render 
 - https://bloomingsocal-sys.github.io/services/environmental-monitoring — Environmental monitoring | Lumacert Labs
 - https://bloomingsocal-sys.github.io/services/shelf-life-testing — Shelf life testing | Lumacert Labs
 - https://bloomingsocal-sys.github.io/services/stability-testing — Stability testing | Lumacert Labs
-- https://bloomingsocal-sys.github.io/industries/pet-food — Pet food testing | Lumacert Labs
+- https://bloomingsocal-sys.github.io/industries/peptides-amino-acids — Peptide testing | Lumacert Labs
 - https://bloomingsocal-sys.github.io/industries/nutraceuticals — Nutraceutical testing | Lumacert Labs
 - https://bloomingsocal-sys.github.io/industries/ready-to-eat — Ready-to-eat testing | Lumacert Labs
 - https://bloomingsocal-sys.github.io/industries/food-manufacturing — Food manufacturing testing | Lumacert Labs
