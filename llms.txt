@@ -36,6 +36,7 @@ Static copies of every public page, for AI or human reviewers who cannot render 
   - HTML export: https://files.manuscdn.com/user_upload_by_module/session_file/310519663371320239/TcbPtyGTZRgDImPp.zip
   - Screenshots: https://files.manuscdn.com/user_upload_by_module/session_file/310519663371320239/bfJKUJjidBjesibE.zip
   - This file: https://files.manuscdn.com/user_upload_by_module/session_file/310519663371320239/jhPDGSJegBSpuisl.txt
+- Independent static mirror (no Manus/Cloudflare edge, reachable by any client): https://bloomingsocal-sys.github.io/ — same 62 pages, prerendered HTML and CSS, no JavaScript required.
 - If your HTTP client receives `error code: 1010` from Cloudflare, the Manus edge has blocked that client signature; fetch any page through https://r.jina.ai/<page-url> instead.
 
 ## Route index
