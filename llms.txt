@@ -22,6 +22,7 @@
 - All public pages are server-rendered static HTML; no login, cookie, CAPTCHA or JavaScript is required to read them.
 - Admin pages under /admin and the JSON API under /api are private and disallowed for crawlers.
 - Sitemap: https://bloomingsocal-sys.github.io/sitemap.xml
+- Address: 5119 N 31st Way, Phoenix, AZ 85016, USA (sample receiving, Mon–Fri 7 AM–6 PM MST)
 - Contact: info@lumacertlabs.com
 
 ## Visual audit package
@@ -90,6 +91,15 @@ Static copies of every public page, for AI or human reviewers who cannot render 
 - https://bloomingsocal-sys.github.io/testing-services/air-sampling — Air sampling testing | Lumacert Labs
 - https://bloomingsocal-sys.github.io/testing-services/environmental-listeria — Environmental Listeria testing | Lumacert Labs
 - https://bloomingsocal-sys.github.io/testing-services/emp-program — EMP program design testing | Lumacert Labs
+- https://bloomingsocal-sys.github.io/testing-services/hplc-purity — HPLC purity (area %) testing | Lumacert Labs
+- https://bloomingsocal-sys.github.io/testing-services/lc-ms-identity — LC-MS identity confirmation testing | Lumacert Labs
+- https://bloomingsocal-sys.github.io/testing-services/peptide-assay — Quantitative peptide content (assay) testing | Lumacert Labs
+- https://bloomingsocal-sys.github.io/testing-services/karl-fischer-water — Water content (Karl Fischer) testing | Lumacert Labs
+- https://bloomingsocal-sys.github.io/testing-services/tfa-counterion — Counter-ion analysis (TFA / acetate) testing | Lumacert Labs
+- https://bloomingsocal-sys.github.io/testing-services/residual-solvents — Residual solvents (USP <467>) testing | Lumacert Labs
+- https://bloomingsocal-sys.github.io/testing-services/endotoxin — Bacterial endotoxin (LAL) testing | Lumacert Labs
+- https://bloomingsocal-sys.github.io/testing-services/sterility-screen — Sterility screen (research-grade) testing | Lumacert Labs
+- https://bloomingsocal-sys.github.io/testing-services/microbial-limits-peptide — Microbial limits (USP <61>/<62>) testing | Lumacert Labs
 - https://bloomingsocal-sys.github.io/services/pathogen-detection — Pathogen detection | Lumacert Labs
 - https://bloomingsocal-sys.github.io/services/indicator-organisms — Indicator organisms | Lumacert Labs
 - https://bloomingsocal-sys.github.io/services/environmental-monitoring — Environmental monitoring | Lumacert Labs
